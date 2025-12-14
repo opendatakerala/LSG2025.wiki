@@ -1,0 +1,30 @@
+Welcome to the Kerala LSG Election Portal 2025
+
+Kerala LSG Election Portal 2025 is a community-driven open data initiative by OpenDataKerala community that showcase the structured, reusable information about the 2025 local self-government (LSG) elections in Kerala and visualizes it through map and data interfaces. It is intended as a public resource for citizens, journalists, researchers, and civic-tech communities to explore LSG-level election data in an open, transparent manner.
+
+== Overview ==
+The portal explores Kerala's 2025 local body election landscape, with separate views for tabular data and interactive maps. It is built and maintained by the OpenDataKerala community, a network that promotes open civic data in collaboration with allied open-data and open-knowledge.
+
+== Features ==
+The home page introduces the 2025 Kerala LSG Election Portal and links to dedicated sections for data tables and maps. It highlights the project’s role as part of OpenDataKerala’s broader effort to make governance and spatial data about Kerala openly accessible.​
+
+== Core feature groups ==
+* Detailed informations about LSG's and its wards
+* Linked informations about the latest delimitaion and LSG Election data
+
+== Navigations ==
+=== Data page ===
+The data section focuses on structured, tabular information related to each LSG's organized at various administrative levels such as corporations, municipalities, and panchayats. Where relevant, datasets build on existing OpenDataKerala repositories (LSG boundary and identifier datasets) and are designed to be linkable ID's to OpenSteetMap, Wikidata and ODK identifiers.
+
+Navigation;
+* It have informations of LSG's and its wards. Indiviual pages for each LSG's in Kerala with detailed informations
+* Have serarch option to search any Panchayaths, Municipalities and Corporations in Kerala
+* Filtered view option by Gram Panchayaths, District Panchayaths, Block Panchayaths, Municipalities and Corporations and view information in tabular and structured data
+
+=== Map page ===
+The map section provides an interactive visualization of Kerala's LSG, integrating election-related attributes on top of existing open mapping work. It reuses geospatial data from OpenDataKerala’s earlier mapping initiatives and data from the delimiation to allow users to navigate from a state-level view down to individual local bodies and wards.
+
+Navigation;
+* Kerala's 2025 LSG Election Map view by Grama, District and Block Panchayaths
+* State wise view > District wise view > LSG wise view
+* Map portal have informations of LSG level and its ward level.
