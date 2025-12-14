@@ -21,6 +21,17 @@ Navigation;
 * Have serarch option to search any Panchayaths, Municipalities and Corporations in Kerala
 * Filtered view option by Gram Panchayaths, District Panchayaths, Block Panchayaths, Municipalities and Corporations and view information in tabular and structured data
 
+* Main Page view (default)
+<img width="1504" height="934" alt="image" src="https://github.com/user-attachments/assets/eb4231b8-5e27-4aa3-b652-391e7534c290" />
+* Main Page view (Clicking any LSG in the KPI)
+<img width="1534" height="933" alt="image" src="https://github.com/user-attachments/assets/cfc1a9ba-c91d-4e27-8c5a-1218fc32675c" />
+* List of LSG's by type
+<img width="1493" height="926" alt="image" src="https://github.com/user-attachments/assets/5ea4b7cf-1b5f-4dd4-a29c-eb9ba945d6a1" />
+* Detailed view of a LSG
+<img width="782" height="935" alt="image" src="https://github.com/user-attachments/assets/d8458945-6b94-4cd6-a75f-1a9b821ef23f" />
+
+
+
 === Map page ===
 The map section provides an interactive visualization of Kerala's LSG, integrating election-related attributes on top of existing open mapping work. It reuses geospatial data from OpenDataKerala’s earlier mapping initiatives and data from the delimiation to allow users to navigate from a state-level view down to individual local bodies and wards.
 
@@ -28,3 +39,14 @@ Navigation;
 * Kerala's 2025 LSG Election Map view by Grama, District and Block Panchayaths
 * State wise view > District wise view > LSG wise view
 * Map portal have informations of LSG level and its ward level.
+
+* State View
+<img width="1602" height="902" alt="image" src="https://github.com/user-attachments/assets/88a7b915-f77d-4403-b636-e5b4c7c0a88c" />
+
+* District View
+<img width="1530" height="909" alt="image" src="https://github.com/user-attachments/assets/d369eeb2-ce9c-4884-a693-a99bac247d6d" />
+
+* LSG view (1st)
+<img width="1567" height="930" alt="image" src="https://github.com/user-attachments/assets/1c505ab6-f5fd-42d0-94f5-c869fdbb5555" />
+* LSG view (2nd)
+<img width="1591" height="934" alt="image" src="https://github.com/user-attachments/assets/28916c05-ac5b-4bd1-86c0-623d1ce403e0" />
